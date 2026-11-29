@@ -34,5 +34,19 @@ public/         static assets
 - Harkaran   : state, rule logic and data
 
 ## Screenshots
+
+Homepage:
 <img width="1710" height="1112" alt="image" src="https://github.com/user-attachments/assets/135a4946-a32c-4cab-84e4-746500f7b95d" />
+
+Transactions:
+<img width="1710" height="1112" alt="image" src="https://github.com/user-attachments/assets/89893668-733d-4295-a321-2e82df746208" />
+
+Rules: 
+<img width="1710" height="1112" alt="image" src="https://github.com/user-attachments/assets/2bb54616-c490-4efb-b5cf-3219d1525358" />
+
+Interactive :
+<img width="1710" height="1112" alt="image" src="https://github.com/user-attachments/assets/5b8750f7-71f9-49f9-bd03-3e158231c7aa" />
+
+
+
 
