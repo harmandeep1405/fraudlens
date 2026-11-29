@@ -34,4 +34,5 @@ public/         static assets
 - Harkaran   : state, rule logic and data
 
 ## Screenshots
-Add screenshots to a `screenshots/` folder: homepage, Transactions page, Rules page, and one interactive component.
+<img width="1710" height="1112" alt="image" src="https://github.com/user-attachments/assets/135a4946-a32c-4cab-84e4-746500f7b95d" />
+
