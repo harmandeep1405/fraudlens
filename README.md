@@ -30,8 +30,8 @@ public/         static assets
 - **Styling:** one stylesheet (app/globals.css) with a shared palette and a responsive layout for desktop and mobile.
 
 ## Team
-- [Name]: frontend, styling and UI/UX
-- [Name]: state, rule logic and data
+- Harmandeep : frontend, styling and UI/UX
+- Harkaran   : state, rule logic and data
 
 ## Screenshots
 Add screenshots to a `screenshots/` folder: homepage, Transactions page, Rules page, and one interactive component.
